@@ -1,0 +1,4 @@
+MATCH (u)-[:installedAt]->(s:Store)<-[:stockedAt]-(i:Inventory)-[:positionFor]->(p:`Product`)
+WHERE i.InventoryStatus = 1
+RETURN s.Name AS storeName, p.ProductName AS productName,
+i.OnHandQuantity AS onHand, i.SafetyStockQuantity AS safetyStock, u.UnitId AS unitId
