@@ -11,10 +11,11 @@ Everything you need to build the Lakeshore Retail ontology with me, step by step
 | `rules.md` | Step 3. The six business rules |
 | `mcp.json` | Step 5. The VS Code file for the ontology's MCP endpoint. Put in your two IDs |
 | `graph-query.gql` | Step 6. The graph query |
+| `data` | Step 1. Microsoft's sample data: 7 CSV files and `SalesReport.pbix` |
 
-## Get the sample data from Microsoft
+## About the sample data
 
-Seven CSV files and `SalesReport.pbix` are in [Microsoft's Fabric samples](https://github.com/microsoft/fabric-samples/tree/main/docs-samples/iq/ontology/new-experience).
+The files in `data` are unchanged copies from [Microsoft's Fabric samples](https://github.com/microsoft/fabric-samples/tree/main/docs-samples/iq/ontology/new-experience). Copyright (c) Microsoft Corporation, shared under the MIT License: see `data/LICENSE-Microsoft.txt`. I copied them on 25 December 2026, so check Microsoft's page for newer versions.
 
 ## Before you run the notebook
 
