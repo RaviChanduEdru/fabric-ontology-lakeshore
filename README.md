@@ -2,6 +2,8 @@
 
 Everything you need to build the Lakeshore Retail ontology with me, step by step.
 
+**[Download all the files as one zip](https://github.com/RaviChanduEdru/fabric-ontology-lakeshore/archive/refs/heads/main.zip)**
+
 | File | Where you use it |
 |---|---|
 | `nb_lakeshore_prepare.ipynb` | Step 1. Turns the CSV files into tables and four filtered views |
